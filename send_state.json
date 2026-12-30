@@ -1,6 +1,5 @@
 {
-  "date": "2026-12-29",
-  "noon": true,
-  "last_send_time": "2026-12-29 20:09:02",
-  "evening": true
+  "date": "2026-12-31",
+  "morning": true,
+  "last_send_time": "2026-12-31 06:23:03"
 }
